@@ -3,6 +3,7 @@
     "name": "MiniProjetReactNative",
     "slug": "MiniProjetReactNative",
     "version": "1.0.0",
+    "scheme": "ecoaction",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
